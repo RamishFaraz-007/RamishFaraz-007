@@ -26,15 +26,15 @@
 
   <!-- Metric grid (2x2) -->
   <!-- Total Contributions -->
-  <text x="24" y="80" fill="#38bdf8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">51</text>
+  <text x="24" y="80" fill="#38bdf8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">55</text>
   <text x="24" y="97" fill="#94a3b8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Contributions (Past Year)</text>
 
   <!-- Total Commits -->
-  <text x="220" y="80" fill="#f8fafc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">43</text>
+  <text x="220" y="80" fill="#f8fafc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">46</text>
   <text x="220" y="97" fill="#94a3b8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Commits Pushed</text>
 
   <!-- Public Repositories -->
-  <text x="24" y="137" fill="#f8fafc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">8</text>
+  <text x="24" y="137" fill="#f8fafc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">9</text>
   <text x="24" y="154" fill="#94a3b8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Public Repositories</text>
 
   <!-- Active Since -->
