@@ -61,6 +61,7 @@ I'm a **Computer Engineering** student at **Air University, Islamabad** building
 
 | Project | Summary | Stack |
 | :--- | :--- | :--- |
+| [**pose-angle-tracker**](https://github.com/RamishFaraz-007/pose-angle-tracker) | Zero-dependency Python engine for BlazePose joint angles, EMA smoothing, rep counting &amp; posture cues (with CI) | `Python` `Edge AI` `CI` |
 | [**Arzen-SOAR-Playbook-Automation**](https://github.com/RamishFaraz-007/Arzen-SOAR-Playbook-Automation) | Phishing response automation with IOC extraction, risk scoring, dry-run/rollback, audit logs & scheduling | `Python` `YAML` `SOAR` |
 | [**Arzens-threat-intelligence-tool**](https://github.com/RamishFaraz-007/Arzens-threat-intelligence-tool) | Multi-API IOC enrichment CLI (VirusTotal, AbuseIPDB, OTX) with caching, bulk analysis & incident reports | `Python` `REST API` `Threat Intel` |
 | [**Smart-Physiotherapy-Posture-Correction-System-FYP-1**](https://github.com/RamishFaraz-007/Smart-Physiotherapy-Posture-Correction-System-FYP-1) | Offline Raspberry Pi 5 physiotherapy assistant with BlazePose, TFLite LSTM rep counting & MAX30102 | `Edge AI` `Raspberry Pi` `OpenCV` |
