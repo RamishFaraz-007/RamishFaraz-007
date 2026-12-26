@@ -1,0 +1,17 @@
+<svg width="1200" height="84" viewBox="0 0 1200 84" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer Banner">
+  <defs>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#0f2942"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#0f172a" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 42C200 10 400 72 600 42C800 12 1000 66 1200 32V84H0V42Z" fill="url(#wave1)"/>
+  <path d="M0 58C240 28 480 82 720 48C960 16 1080 58 1200 46V84H0V58Z" fill="url(#wave2)"/>
+  <line x1="0" y1="83" x2="1200" y2="83" stroke="#0ea5e9" stroke-opacity="0.4" stroke-width="1"/>
+</svg>
